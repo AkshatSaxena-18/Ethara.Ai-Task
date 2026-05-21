@@ -6,4 +6,7 @@ export default defineConfig({
   server: {
     port: 5173,
   },
+  preview: {
+    allowedHosts: ['etharaai-task-production-f58a.up.railway.app'],
+  },
 });
